@@ -1,0 +1,298 @@
+{
+  "title": "Aprendizaje autorregulado",
+  "subtitle": "Organiza tus metas de aprendizaje, objetivos y tareas como parte de tu viaje de",
+  "subtitleLink": "aprendizaje autorregulado",
+  "breadcrumbs": {
+    "learningGoals": "Metas de aprendizaje"
+  },
+  "addGoal": {
+    "placeholder": "Agregar meta de aprendizaje",
+    "button": "Agregar meta",
+    "modalTitle": "Agregar meta de aprendizaje",
+    "title": "Título",
+    "titlePlaceholder": "Aprender JavaScript",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Dominar JavaScript para construir aplicaciones web interactivas",
+    "personalImpact": "Impacto personal",
+    "personalImpactPlaceholder": "Por qué este objetivo es importante para ti"
+  },
+  "empty": {
+    "title": "Aún no hay metas de aprendizaje",
+    "description": "Agrega tu primer meta de aprendizaje para comenzar tu viaje educativo"
+  },
+  "goalCard": {
+    "started": "Iniciado:",
+    "notStarted": "Aún no iniciado",
+    "objectives": "objetivos",
+    "complete": "completo",
+    "noObjectives": "Aún no hay objetivos. ¡Comienza a desglosar esta meta!",
+    "viewGoal": "Ver meta",
+    "deleteGoal": "Eliminar meta",
+    "convertToRoadmap": "Transformar en plan de aprendizaje"
+  },
+  "goalDetail": {
+    "title": "Título",
+    "description": "Descripción",
+    "impact": "Impacto",
+    "saving": "Guardando...",
+    "elapsed": "Transcurrido:",
+    "dates": {
+      "title": "Fechas",
+      "readOnly": "Solo lectura",
+      "createdAt": "Creado el",
+      "updatedAt": "Actualizado el",
+      "startedAt": "Iniciado el",
+      "completedAt": "Completado el"
+    },
+    "status": {
+      "notStarted": "No iniciado",
+      "inProgress": "En progreso",
+      "completed": "Completado"
+    },
+    "notFound": {
+      "title": "Meta no encontrada",
+      "description": "La meta de aprendizaje que buscas no existe o ha sido eliminada.",
+      "button": "Volver a metas de aprendizaje"
+    }
+  },
+  "objectives": {
+    "title": "Objetivos",
+    "addObjective": "Agregar objetivo",
+    "searchPlaceholder": "Buscar objetivos...",
+    "filterColumn": "Filtrar columna",
+    "tabs": {
+      "all": "Todos",
+      "incomplete": "Incompletos",
+      "ongoing": "En curso",
+      "finished": "Finalizados"
+    },
+    "filters": {
+      "priorityLevel": "Nivel de prioridad",
+      "progressStatus": "Estado de progreso",
+      "filterByProgress": "Filtrar por progreso",
+      "high": "Alta",
+      "medium": "Media",
+      "low": "Baja",
+      "notStarted": "No iniciado",
+      "inProgress": "En progreso",
+      "completed": "Completado",
+      "paused": "Pausado"
+    },
+    "table": {
+      "objective": "Objetivo",
+      "status": "Estado",
+      "priority": "Prioridad",
+      "dueDate": "Fecha límite",
+      "progress": "Progreso",
+      "actions": "Acciones",
+      "noDueDate": "Sin fecha límite",
+      "noObjectivesFound": "No se encontraron objetivos para esta meta de aprendizaje.",
+      "noObjectivesMatchFilters": "No hay objetivos que coincidan con tus filtros actuales.",
+      "errorLoading": "Error al cargar objetivos",
+      "viewObjective": "Ver objetivo",
+      "deleteObjective": "Eliminar objetivo",
+      "pagination": {
+        "rowsPerPage": "Filas por página:",
+        "displayedRows": "{{from}}-{{to}} de {{count}}"
+      }
+    },
+    "addModal": {
+      "title": "Crear objetivo",
+      "titleLabel": "Título",
+      "titlePlaceholder": "Título del objetivo",
+      "descriptionLabel": "Descripción",
+      "descriptionPlaceholder": "Agregar una breve descripción",
+      "priorityLabel": "Prioridad",
+      "dueDateLabel": "Fecha límite *",
+      "dueDatePlaceholder": "dd/mm/aaaa",
+      "createButton": "Crear",
+      "validation": {
+        "titleRequired": "El título es obligatorio",
+        "descriptionRequired": "La descripción es obligatoria",
+        "priorityRequired": "La prioridad es obligatoria"
+      }
+    },
+    "deleteModal": {
+      "title": "Confirmar eliminación",
+      "message": "¿Estás seguro de que deseas eliminar \"{{title}}\"? Esta acción no se puede deshacer."
+    },
+    "detail": {
+      "title": "Título",
+      "description": "Descripción",
+      "priority": "Prioridad",
+      "dueDate": "Fecha límite",
+      "saving": "Guardando...",
+      "elapsed": "Transcurrido:",
+      "dates": {
+        "title": "Fechas",
+        "createdAt": "Creado el",
+        "updatedAt": "Actualizado el",
+        "startedAt": "Iniciado el",
+        "completedAt": "Completado el",
+        "dueDate": "Fecha límite"
+      },
+      "taskBreakdown": {
+        "title": "Desglose de tareas",
+        "subtitle": "Desglosa este objetivo en sub-tareas manejables y rastrea su progreso",
+        "addTask": "Agregar tarea",
+        "failedToLoad": "Error al cargar las tareas. Por favor, inténtalo de nuevo.",
+        "noTasksFound": "No se encontraron tareas para este objetivo.",
+        "viewTask": "Ver tarea",
+        "deleteTask": "Eliminar tarea",
+        "confirmDeleteMessage": "¿Estás seguro de que deseas eliminar \"{{title}}\"? Esta acción no se puede deshacer."
+      },
+      "notFound": {
+        "title": "Objetivo no encontrado",
+        "description": "El objetivo que buscas no existe o ha sido eliminado.",
+        "button": "Volver a la meta de aprendizaje"
+      }
+    },
+    "kanban": {
+      "todo": "POR HACER",
+      "inProgress": "EN PROGRESO",
+      "done": "HECHO",
+      "paused": "PAUSADO",
+      "taskReordered": "Tarea reordenada dentro de la columna",
+      "taskMoved": "Tarea movida de {{from}} a {{to}}"
+    },
+    "addTaskModal": {
+      "title": "Crear tarea",
+      "subtitle": "Completa los detalles a continuación para crear tu nueva tarea. Sé específico con tu título y descripción para ayudar a tu yo futuro a entender exactamente qué necesita hacerse.",
+      "titleLabel": "Título",
+      "titlePlaceholder": "Título de la tarea",
+      "descriptionLabel": "Descripción",
+      "descriptionPlaceholder": "Describe qué necesita hacerse",
+      "taskTypeLabel": "Tipo de tarea",
+      "taskTypes": {
+        "reading": "Lectura",
+        "practice": "Práctica",
+        "writing": "Escritura",
+        "research": "Investigación",
+        "listening": "Escucha",
+        "discussion": "Discusión",
+        "problem_solving": "Resolución de problemas",
+        "experimenting": "Experimentación",
+        "teaching": "Enseñanza",
+        "other": "Otro"
+      },
+      "priorityLabel": "Prioridad",
+      "estimatedPomodorosLabel": "Tiempo estimado (pomodoros)",
+      "estimatedPomodorosHelper": "1 pomodoro = {{minutes}} min",
+      "estimatedPomodorosHelperDefault": "Aún no has configurado tu pomodoro. Por ahora, 1 pomodoro = 60 min.",
+      "dueDateLabel": "Fecha límite",
+      "dueDateHelper": "¿Cuándo necesita completarse esto?",
+      "isOptionalLabel": "Esta tarea es opcional",
+      "isOptionalHelper": "Marca como opcional para que no bloquee tu plan.",
+      "createButton": "Crear",
+      "validation": {
+        "titleRequired": "El título es obligatorio",
+        "descriptionRequired": "La descripción es obligatoria",
+        "taskTypeRequired": "El tipo de tarea es obligatorio",
+        "priorityRequired": "La prioridad es obligatoria",
+        "estimatedTimeRequired": "El tiempo estimado es obligatorio"
+      }
+    }
+  },
+  "pagination": {
+    "resultsPerPage": "Resultados por página",
+    "of": "de",
+    "rowsPerPage": "Filas por página:",
+    "displayedRows": "{{from}}-{{to}} de {{count}}"
+  },
+  "validation": {
+    "titleRequired": "El título es obligatorio",
+    "descriptionRequired": "La descripción es obligatoria",
+    "impactRequired": "El impacto es obligatorio"
+  },
+  "toasts": {
+    "goals": {
+      "createError": "Error al crear la meta",
+      "createSuccess": "{{title}} agregado a tus metas de aprendizaje.",
+      "updateError": "Error al actualizar la meta",
+      "updateSuccess": "Meta actualizada exitosamente",
+      "deleteError": "Error al eliminar la meta",
+      "deleteSuccess": "Meta eliminada exitosamente",
+      "convertError": "Error al convertir la meta en plan de aprendizaje",
+      "convertSuccess": "¡Meta de aprendizaje convertida en plan de aprendizaje exitosamente!"
+    },
+    "objectives": {
+      "createError": "Error al crear el objetivo. Por favor, inténtalo de nuevo.",
+      "createSuccess": "¡Objetivo creado exitosamente!",
+      "updateError": "Error al actualizar el objetivo. Por favor, inténtalo de nuevo.",
+      "updateSuccess": "¡Objetivo actualizado exitosamente!",
+      "deleteError": "Error al eliminar el objetivo",
+      "deleteSuccess": "Objetivo eliminado exitosamente"
+    },
+    "tasks": {
+      "createError": "Error al crear la tarea. Por favor, inténtalo de nuevo.",
+      "createSuccess": "¡Tarea creada exitosamente!",
+      "updateError": "Error al actualizar la tarea. Por favor, inténtalo de nuevo.",
+      "updateSuccess": "¡Tarea actualizada exitosamente!",
+      "deleteError": "Error al eliminar la tarea",
+      "deleteSuccess": "Tarea eliminada exitosamente",
+      "moveError": "Error al mover la tarea. Por favor, inténtalo de nuevo."
+    },
+    "selfEvaluation": {
+      "saveSuccess": "Auto-evaluación guardada exitosamente",
+      "saveError": "Error al guardar la auto-evaluación"
+    }
+  },
+  "help": {
+    "title": "Preguntas frecuentes",
+    "subtitle": "Encuentra respuestas a las preguntas más comunes sobre el aprendizaje autorregulado",
+    "questions": {
+      "q1": {
+        "question": "¿Qué es el aprendizaje autorregulado?",
+        "answer": "Es la capacidad de gestionar tu propio proceso de aprendizaje: estableces metas, planificas, monitoreas tu progreso, ajustas tus estrategias y reflexionas sobre lo que funciona mejor para ti. Es un enfoque activo en el que tú controlas tu aprendizaje."
+      },
+      "q2": {
+        "question": "¿Por qué es importante aprender de forma autorregulada?",
+        "answer": "Porque te permite aprender de manera más eficiente y consciente. Desarrollas autonomía, mejoras tu capacidad para resolver problemas y aumentas tu motivación y persistencia frente a retos académicos o profesionales."
+      },
+      "q3": {
+        "question": "¿Cómo me ayuda este módulo a aprender a aprender?",
+        "answer": "Este módulo fortalece tu capacidad de aprender a aprender al ofrecerte un entorno donde puedes planificar, supervisar y evaluar tu propio proceso de aprendizaje. Permite estructurar metas, establecer objetivos alcanzables y desglosar tareas, favoreciendo así la metacognición, la autorregulación y el desarrollo de estrategias efectivas para aprender de manera autónoma."
+      },
+      "q4": {
+        "question": "¿Qué diferencia hay entre una meta, un objetivo y una tarea?",
+        "answer": "Meta: es el propósito general de aprendizaje.\n\nObjetivo: es un paso intermedio concreto que te acerca a tu meta.\n\nTarea: son acciones específicas y manejables para avanzar en cada objetivo."
+      },
+      "q5": {
+        "question": "¿Cómo sé si estoy progresando bien?",
+        "answer": "Puedes revisar marcadores como:\n\n• tareas completadas,\n• objetivos alcanzados,\n• tiempo dedicado,\n• ajustes que realizas en el proceso,\n• claridad con la que puedes explicar lo que aprendiste.\n\nLa clave es observar tendencias, no perfección diaria."
+      },
+      "q6": {
+        "question": "¿Qué hago si me cuesta empezar o mantenerme constante?",
+        "answer": "Prueba estas estrategias:\n\n• Reduce tus tareas a pasos más pequeños.\n• Establece límites de tiempo breves (5–10 min).\n• Ajusta tu meta si es demasiado amplia.\n• Revisa qué obstáculos tienes y cómo puedes gestionarlos.\n• Celebra pequeños logros para mantener motivación."
+      },
+      "q7": {
+        "question": "¿Qué ocurre si necesito modificar mis metas u objetivos?",
+        "answer": "Es totalmente normal. En el aprendizaje autorregulado las metas se ajustan cuando cambian tus necesidades, prioridades o condiciones. Modificar y ajustar es parte del proceso, no un retroceso."
+      },
+      "q8": {
+        "question": "¿Debo completar todo para considerar que aprendí algo?",
+        "answer": "No. Aprender autorreguladamente significa que conoces cuándo has adquirido suficiente comprensión para avanzar."
+      },
+      "q9": {
+        "question": "¿Por qué registro mis fechas de inicio y finalización?",
+        "answer": "Para ayudarte a visualizar tu camino de aprendizaje. No sirven para juzgarte, sino para que puedas reconocer patrones, identificar cuánto tiempo te toma aprender algo y mejorar tu planificación futura."
+      },
+      "q10": {
+        "question": "¿Qué pasa si elimino una tarea u objetivo?",
+        "answer": "Tu progreso mantiene la trazabilidad histórica. Puedes ajustar lo que necesites sin perder tus hitos. Ajustar tu plan es parte natural del aprendizaje flexible y reflexivo."
+      },
+      "q11": {
+        "question": "¿Cómo puedo reflexionar sobre mi aprendizaje?",
+        "answer": "Al finalizar una tarea, este módulo te ofrece un formulario de auto-evaluación que te invita a detenerte y pensar en cómo realizaste tu trabajo. A través de preguntas breves, puedes identificar qué te funcionó, qué dificultades encontraste, qué estrategias utilizaste y qué podrías ajustar para avanzar mejor. Esta pausa reflexiva convierte cada tarea en una oportunidad para conocerte como aprendiz y mejorar tu manera de aprender en el futuro."
+      },
+      "q12": {
+        "question": "¿El aprendizaje autorregulado sirve solo para estudiar?",
+        "answer": "No. También mejora habilidades en el trabajo, proyectos personales, comunicación, productividad y crecimiento personal. Es una competencia para toda la vida."
+      },
+      "q13": {
+        "question": "¿Por qué una meta u objetivo pueden aparecer como \"completados\" aunque haya añadido nuevas tareas u objetivos después?",
+        "answer": "El sistema marca como completada una meta u objetivo la primera vez que alcanzas el conjunto de tareas u objetivos definidos inicialmente. Si luego añades nuevos elementos, la marca de completado se conserva porque corresponde al hito original. En el futuro se integrará un registro de versiones y cambios para que puedas visualizar con mayor precisión cómo evoluciona tu planificación."
+      }
+    }
+  }
+}

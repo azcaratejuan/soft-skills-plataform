@@ -1,0 +1,275 @@
+{
+  "home": {
+    "gameSessions": "Game sessions",
+    "howToPlay": "How to play"
+  },
+  "howToPlay": {
+    "title": "Game Guide: Codebreakers",
+    "subtitle": "Learn how to play and improve your active listening skills",
+    "objective": {
+      "title": "Objective",
+      "description": "Codebreakers is designed to help you listen better. Each round challenges you to understand, remember, and explain what you hear, while practicing key skills like identifying important ideas, asking questions, and communicating clearly. It's a fun and dynamic way to improve your active listening."
+    },
+    "howToPlay": {
+      "title": "How to Play",
+      "step1": "Start a game session by creating a new one or choosing one you already have.",
+      "step2": "Configure your session: select how many rounds you want to play, the difficulty level, and the game modes you want to practice.",
+      "step3": "Listen carefully to the audio in each round. Depending on the mode, you'll be able to listen to it once or several times.",
+      "step4": "Solve the challenge according to the game mode: answer a question, fill in blanks, paraphrase, summarize, or formulate clarifying questions.",
+      "step5": "Submit your answer and receive immediate feedback. Observe your performance, learn from the process, and continue to the next round."
+    },
+    "gameModes": {
+      "title": "Game Modes",
+      "focus": {
+        "title": "Focus",
+        "description": "Test your comprehension by answering multiple-choice questions about the audio content."
+      },
+      "cloze": {
+        "title": "Fill in the Blanks",
+        "description": "Listen carefully and complete the missing words in a text based on the audio."
+      },
+      "paraphrase": {
+        "title": "Paraphrase",
+        "description": "Restate the main ideas from the audio using your own words, maintaining the original meaning."
+      },
+      "summarize": {
+        "title": "Summarize",
+        "description": "Create a brief version with the key points you heard in the audio."
+      },
+      "clarify": {
+        "title": "Clarifying Questions",
+        "description": "Formulate questions that help you delve deeper into what you heard or clarify details to demonstrate understanding."
+      }
+    },
+    "tips": {
+      "title": "Tips for Success",
+      "tip1": "Listen with intention: focus on the main ideas rather than trying to remember every word.",
+      "tip2": "Use your replays strategically: don't spend them all at the beginning; save them to confirm or clarify key information.",
+      "tip3": "Take notes if needed: recording key words or central ideas can help you organize your response.",
+      "tip4": "Rephrase to understand better: trying to explain what you heard in your own words improves retention.",
+      "tip5": "Practice consistently: your listening skills will improve with practice and you'll be able to see your progress over time."
+    }
+  },
+  "sessions": {
+    "title": {
+      "part1": "Your game",
+      "part2": "Sessions"
+    },
+    "createNew": "Create new session",
+    "createDescription": "Configure and create your own game session",
+    "deleteTitle": "Delete session",
+    "deleteMessage": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
+    "status": {
+      "notStarted": "Not started",
+      "inProgress": "In progress",
+      "completed": "Completed",
+      "paused": "Paused",
+      "cancelled": "Cancelled"
+    },
+    "actions": {
+      "start": "Start",
+      "play": "Play",
+      "continuePlaying": "Continue playing"
+    }
+  },
+  "result": {
+    "retry": "Retry",
+    "started": "Started",
+    "finished": "Finished",
+    "overallPerformance": "Overall performance",
+    "totalRounds": "Total rounds",
+    "totalScore": "Total score",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "noRounds": "No rounds available",
+    "round": "Round",
+    "audioContent": "Audio content",
+    "score": "Score: {{score}} / {{maxScore}}",
+    "evaluation": {
+      "questionAsked": "Question asked",
+      "yourAnswer": "Your answer:",
+      "correctAnswer": "Correct answer:",
+      "filledBlanks": "Filled blanks",
+      "yourResponses": "Your responses:",
+      "correctResponses": "Correct responses:",
+      "yourParaphrase": "Your paraphrase",
+      "yourWording": "Your wording:",
+      "referenceParaphrase": "Reference paraphrase:",
+      "summary": "Summary",
+      "yourSummary": "Your summary:",
+      "referenceSummary": "Reference summary:",
+      "clarifyingQuestions": "Clarifying questions",
+      "questionsYouAsked": "Questions you asked:",
+      "referenceQuestions": "Reference questions:",
+      "question": "Question:"
+    },
+    "pagination": {
+      "of": "of"
+    },
+    "blank": "Blank"
+  },
+  "play": {
+    "audioContent": "Audio content",
+    "replayAudio": "Replay audio",
+    "noReplaysLeft": "No replays left",
+    "replays": "Replays",
+    "maxReplaysReached": "⚠️ Maximum replays reached. Submit your answer now.",
+    "question": "Question",
+    "selectAnswer": "Select your answer:",
+    "submitAnswer": "Submit Answer",
+    "tryAgain": "Try Again",
+    "finishSession": "Finish session",
+    "nextRound": "Next round →",
+    "progress": "Progress",
+    "round": "Round",
+    "correct": "✓ Correct!",
+    "incorrect": "✗ Incorrect",
+    "score": "Score",
+    "correctAnswer": "Correct answer:",
+    "possibleAnswer": "Possible answer:",
+    "possibleQuestions": "Possible questions:",
+    "answer": "Answer:",
+    "error": {
+      "title": "Oops! Something went wrong",
+      "loadFailed": "Failed to load game round. Please try again.",
+      "goBack": "Go Back"
+    },
+    "settings": {
+      "title": "Game settings",
+      "allowedModes": "Allowed game modes (select at least one)",
+      "focus": "Focus",
+      "cloze": "Fill in the blanks",
+      "paraphrase": "Paraphrase",
+      "summarize": "Summarize",
+      "clarify": "Clarify questions"
+    },
+    "form": {
+      "createSession": "Create session",
+      "updateConfiguration": "Update configuration"
+    },
+    "validation": {
+      "failed": "Validation failed",
+      "selectAnswer": "Please select an answer",
+      "fillAllBlanks": "Please fill in all the blanks",
+      "provideParaphrase": "Please provide a paraphrase",
+      "provideSummary": "Please provide a summary",
+      "askClarifyingQuestion": "Please ask at least one clarifying question",
+      "invalidPlayMode": "Invalid play mode"
+    },
+    "modes": {
+      "paraphrase": {
+        "title": "Paraphrase the content",
+        "description": "Restate the main ideas in your own words without changing the meaning.",
+        "prompt": "Paraphrase what you heard:"
+      },
+      "summarize": {
+        "title": "Summarize the content",
+        "description": "Provide a brief summary of the key points you heard.",
+        "prompt": "Summarize what you heard:"
+      },
+      "clarify": {
+        "title": "Clarify the content",
+        "description": "Ask clarifying questions about what you heard or provide additional context.",
+        "prompt": "What would you like to clarify:"
+      },
+      "default": {
+        "title": "Provide your response",
+        "description": "Type your response here.",
+        "prompt": "Your response:"
+      }
+    },
+    "cloze": {
+      "title": "Fill in the blanks",
+      "description": "Listen carefully and complete the missing words in the following text:",
+      "blankPlaceholder": "Blank {{number}}"
+    },
+    "clarify": {
+      "title": "What would you like to clarify:",
+      "questionPlaceholder": "Question {{number}}...",
+      "addQuestion": "Add another question"
+    },
+    "textInput": {
+      "placeholder": "Type your response here..."
+    },
+    "sessionForm": {
+      "sessionName": {
+        "label": "Session name",
+        "placeholder": "Enter session name",
+        "editAriaLabel": "Edit room name",
+        "confirmAriaLabel": "Confirm room name change",
+        "cancelAriaLabel": "Cancel room name change"
+      },
+      "gameSettings": {
+        "title": "Game settings",
+        "totalRounds": "Total rounds (1-10)",
+        "maxReplaysPerRound": "Max replays per round (1-5)",
+        "reuseExistingChallenges": "Reuse existing challenges",
+        "reuseExistingChallengesTooltip": "Use already created challenges to practice without generating new ones."
+      },
+      "contentSettings": {
+        "title": "Content settings",
+        "allowedPromptTypes": "Allowed prompt types (select at least one)",
+        "promptTypes": {
+          "descriptive": "Descriptive",
+          "historicalEvent": "Historical event",
+          "instructional": "Instructional",
+          "dialogue": "Dialogue",
+          "narratedDialogue": "Narrated dialogue",
+          "descriptions": {
+            "descriptive": "Audio that describes objects, scenes, or situations to train observation and understanding of details.",
+            "historicalEvent": "Audio that narrates a real historical event, allowing practice in understanding contexts, causes, and consequences.",
+            "instructional": "Audio with clear steps or instructions to follow an action or process, focused on procedural listening skills.",
+            "dialogue": "Conversation between two or more people where you must capture turns, intentions, and key messages.",
+            "narratedDialogue": "A narrator recounts a dialogue that occurred between characters, mixing narration and direct quotes to work on attention and sequential memory."
+          }
+        },
+        "difficultyLevel": "Difficulty level",
+        "difficulty": {
+          "easy": "Easy",
+          "intermediate": "Intermediate",
+          "hard": "Hard"
+        }
+      },
+      "audioEffects": {
+        "title": "Audio effects (optional)",
+        "reverb": "Reverb (0.0 - 1.0)",
+        "echo": "Echo (0.0 - 1.0)",
+        "backgroundNoise": "Background noise (0.0 - 1.0)",
+        "speedVariation": "Speed variation (0.0 - 1.0)"
+      }
+    },
+    "settingsModal": {
+      "title": "Session settings - {{name}}",
+      "subtitle": "Manage session configuration",
+      "configurationTab": "Configuration"
+    }
+  },
+  "toasts": {
+    "sessions": {
+      "fetchError": "Error fetching game sessions",
+      "fetchByIdError": "Error fetching game session",
+      "createSuccess": "Game session created successfully!",
+      "createError": "Error creating game session",
+      "updateSuccess": "Game session updated successfully!",
+      "updateError": "Error updating game session",
+      "updateConfigSuccess": "Game session configuration updated successfully!",
+      "updateConfigError": "Error updating game session",
+      "deleteSuccess": "Game session deleted successfully.",
+      "deleteError": "Error deleting game session",
+      "startSuccess": "Game session started successfully!",
+      "startError": "Error starting game session"
+    },
+    "play": {
+      "fetchRoundError": "Error fetching current round",
+      "replayLimitReached": "Replay limit reached",
+      "replayError": "Couldn't update replay. Try again.",
+      "noCurrentRound": "No current round available",
+      "submitError": "Error submitting attempt",
+      "advanceError": "Error advancing to next round",
+      "finishSuccess": "Session finished successfully!",
+      "finishError": "Error finishing session",
+      "fetchResultError": "Error fetching session result"
+    }
+  }
+}
+

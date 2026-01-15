@@ -1,0 +1,275 @@
+{
+  "home": {
+    "gameSessions": "Sesiones de juego",
+    "howToPlay": "Guía de juego"
+  },
+  "howToPlay": {
+    "title": "Guía de juego: Codebreakers",
+    "subtitle": "Aprende a jugar y mejora tus habilidades de escucha activa",
+    "objective": {
+      "title": "Objetivo",
+      "description": "Codebreakers está pensado para ayudarte a escuchar mejor. Cada ronda te reta a entender, recordar y explicar lo que oyes, mientras practicas habilidades clave como identificar ideas importantes, hacer preguntas y comunicarte con claridad. Es una forma divertida y dinámica de mejorar tu escucha activa."
+    },
+    "howToPlay": {
+      "title": "Cómo jugar",
+      "step1": "Inicia una sesión de juego creando una nueva o eligiendo una que ya tengas.",
+      "step2": "Configura tu sesión: selecciona cuántas rondas quieres jugar, el nivel de dificultad y los modos de juego que deseas practicar.",
+      "step3": "Escucha con atención el audio de cada ronda. Dependiendo de la modalidad, podrás escucharlo una o varias veces.",
+      "step4": "Resuelve el desafío según el modo de juego: responde una pregunta, completa espacios, parafrasea, resume o formula preguntas aclaratorias.",
+      "step5": "Envía tu respuesta y recibe retroalimentación inmediata. Observa tu desempeño, aprende del proceso y continúa con la siguiente ronda."
+    },
+    "gameModes": {
+      "title": "Modos de juego",
+      "focus": {
+        "title": "Enfoque",
+        "description": "Pon a prueba tu comprensión respondiendo preguntas de opción múltiple sobre el contenido del audio."
+      },
+      "cloze": {
+        "title": "Completar espacios",
+        "description": "Escucha con detalle y completa las palabras faltantes en un texto basado en el audio."
+      },
+      "paraphrase": {
+        "title": "Paráfrasis",
+        "description": "Reformula las ideas principales del audio utilizando tus propias palabras, manteniendo el significado original."
+      },
+      "summarize": {
+        "title": "Resumen",
+        "description": "Elabora una versión breve con los puntos clave que escuchaste en el audio."
+      },
+      "clarify": {
+        "title": "Preguntas aclaratorias",
+        "description": "Formula preguntas que te ayuden a profundizar en lo que escuchaste o aclara detalles para demostrar comprensión."
+      }
+    },
+    "tips": {
+      "title": "Consejos para el éxito",
+      "tip1": "Escucha con intención: concéntrate en las ideas principales en lugar de intentar recordar cada palabra.",
+      "tip2": "Usa tus repeticiones estratégicamente: no gastes todas al inicio; guárdalas para confirmar o aclarar información clave.",
+      "tip3": "Toma notas si lo necesitas: registrar palabras clave o ideas centrales puede ayudarte a organizar tu respuesta.",
+      "tip4": "Reformula para comprender mejor: intentar explicar lo que escuchaste con tus propias palabras mejora la retención.",
+      "tip5": "Practica de forma constante: tus habilidades de escucha mejorarán con la práctica y podrás ver tu progreso con el tiempo."
+    }
+  },
+  "sessions": {
+    "title": {
+      "part1": "Tus sesiones",
+      "part2": "de juego"
+    },
+    "createNew": "Crear nueva sesión",
+    "createDescription": "Configura y crea tu propia sesión de juego",
+    "deleteTitle": "Eliminar sesión",
+    "deleteMessage": "¿Estás seguro de que deseas eliminar \"{{name}}\"? Esta acción no se puede deshacer.",
+    "status": {
+      "notStarted": "No iniciado",
+      "inProgress": "En progreso",
+      "completed": "Completado",
+      "paused": "Pausado",
+      "cancelled": "Cancelado"
+    },
+    "actions": {
+      "start": "Iniciar",
+      "play": "Jugar",
+      "continuePlaying": "Continuar jugando"
+    }
+  },
+  "result": {
+    "retry": "Reintentar",
+    "started": "Iniciado",
+    "finished": "Finalizado",
+    "overallPerformance": "Rendimiento general",
+    "totalRounds": "Rondas totales",
+    "totalScore": "Puntuación total",
+    "correct": "Correcto",
+    "incorrect": "Incorrecto",
+    "noRounds": "No hay rondas disponibles",
+    "round": "Ronda",
+    "audioContent": "Contenido de audio",
+    "score": "Puntuación: {{score}} / {{maxScore}}",
+    "evaluation": {
+      "questionAsked": "Pregunta realizada",
+      "yourAnswer": "Tu respuesta:",
+      "correctAnswer": "Respuesta correcta:",
+      "filledBlanks": "Espacios completados",
+      "yourResponses": "Tus respuestas:",
+      "correctResponses": "Respuestas correctas:",
+      "yourParaphrase": "Tu paráfrasis",
+      "yourWording": "Tu redacción:",
+      "referenceParaphrase": "Paráfrasis de referencia:",
+      "summary": "Resumen",
+      "yourSummary": "Tu resumen:",
+      "referenceSummary": "Resumen de referencia:",
+      "clarifyingQuestions": "Preguntas de aclaración",
+      "questionsYouAsked": "Preguntas que realizaste:",
+      "referenceQuestions": "Preguntas de referencia:",
+      "question": "Pregunta:"
+    },
+    "pagination": {
+      "of": "de"
+    },
+    "blank": "Espacio"
+  },
+  "play": {
+    "audioContent": "Contenido de audio",
+    "replayAudio": "Reproducir audio",
+    "noReplaysLeft": "No quedan repeticiones",
+    "replays": "Repeticiones",
+    "maxReplaysReached": "⚠️ Se alcanzó el máximo de repeticiones. Envía tu respuesta ahora.",
+    "question": "Pregunta",
+    "selectAnswer": "Selecciona tu respuesta:",
+    "submitAnswer": "Enviar respuesta",
+    "tryAgain": "Intentar de nuevo",
+    "finishSession": "Finalizar sesión",
+    "nextRound": "Siguiente ronda →",
+    "progress": "Progreso",
+    "round": "Ronda",
+    "correct": "✓ ¡Correcto!",
+    "incorrect": "✗ Incorrecto",
+    "score": "Puntuación",
+    "correctAnswer": "Respuesta correcta:",
+    "possibleAnswer": "Respuesta posible:",
+    "possibleQuestions": "Preguntas posibles:",
+    "answer": "Respuesta:",
+    "error": {
+      "title": "¡Ups! Algo salió mal",
+      "loadFailed": "Error al cargar la ronda del juego. Por favor, inténtalo de nuevo.",
+      "goBack": "Volver"
+    },
+    "settings": {
+      "title": "Configuración de juego",
+      "allowedModes": "Modos de juego permitidos (selecciona al menos uno)",
+      "focus": "Enfoque",
+      "cloze": "Completar espacios",
+      "paraphrase": "Paráfrasis",
+      "summarize": "Resumir",
+      "clarify": "Aclarar"
+    },
+    "form": {
+      "createSession": "Crear sesión",
+      "updateConfiguration": "Actualizar configuración"
+    },
+    "validation": {
+      "failed": "Error de validación",
+      "selectAnswer": "Por favor, selecciona una respuesta",
+      "fillAllBlanks": "Por favor, completa todos los espacios",
+      "provideParaphrase": "Por favor, proporciona una paráfrasis",
+      "provideSummary": "Por favor, proporciona un resumen",
+      "askClarifyingQuestion": "Por favor, haz al menos una pregunta aclaratoria",
+      "invalidPlayMode": "Modo de juego inválido"
+    },
+    "modes": {
+      "paraphrase": {
+        "title": "Parafrasear el contenido",
+        "description": "Reformula las ideas principales con tus propias palabras sin cambiar el significado.",
+        "prompt": "Parafrasea lo que escuchaste:"
+      },
+      "summarize": {
+        "title": "Resumir el contenido",
+        "description": "Proporciona un resumen breve de los puntos clave que escuchaste.",
+        "prompt": "Resume lo que escuchaste:"
+      },
+      "clarify": {
+        "title": "Aclarar el contenido",
+        "description": "Haz preguntas aclaratorias sobre lo que escuchaste o proporciona contexto adicional.",
+        "prompt": "¿Qué te gustaría aclarar:"
+      },
+      "default": {
+        "title": "Proporciona tu respuesta",
+        "description": "Escribe tu respuesta aquí.",
+        "prompt": "Tu respuesta:"
+      }
+    },
+    "cloze": {
+      "title": "Completa los espacios",
+      "description": "Escucha con atención y completa las palabras faltantes en el siguiente texto:",
+      "blankPlaceholder": "Espacio {{number}}"
+    },
+    "clarify": {
+      "title": "¿Qué te gustaría aclarar:",
+      "questionPlaceholder": "Pregunta {{number}}...",
+      "addQuestion": "Agregar otra pregunta"
+    },
+    "textInput": {
+      "placeholder": "Escribe tu respuesta aquí..."
+    },
+    "sessionForm": {
+      "sessionName": {
+        "label": "Nombre de sesión",
+        "placeholder": "Ingresa el nombre de la sesión",
+        "editAriaLabel": "Editar nombre de sesión",
+        "confirmAriaLabel": "Confirmar cambio de nombre de sesión",
+        "cancelAriaLabel": "Cancelar cambio de nombre de sesión"
+      },
+      "gameSettings": {
+        "title": "Configuración de juego",
+        "totalRounds": "Rondas totales (1-10)",
+        "maxReplaysPerRound": "Máximo de repeticiones por ronda (1-5)",
+        "reuseExistingChallenges": "Reutilizar desafíos existentes",
+        "reuseExistingChallengesTooltip": "Usa desafíos ya creados para practicar sin generar nuevos."
+      },
+      "contentSettings": {
+        "title": "Configuración de contenido",
+        "allowedPromptTypes": "Tipos de prompts permitidos (selecciona al menos uno)",
+        "promptTypes": {
+          "descriptive": "Descriptivo",
+          "historicalEvent": "Evento histórico",
+          "instructional": "Instructivo",
+          "dialogue": "Diálogo",
+          "narratedDialogue": "Diálogo narrado",
+          "descriptions": {
+            "descriptive": "Audio que describe objetos, escenas o situaciones para entrenar la observación y comprensión de detalles.",
+            "historicalEvent": "Audio que relata un hecho histórico real, permitiendo practicar comprensión de contextos, causas y consecuencias.",
+            "instructional": "Audio con pasos o indicaciones claras para seguir una acción o proceso, enfocado en habilidades de escucha procedural.",
+            "dialogue": "Conversación entre dos o más personas donde debes captar turnos, intenciones y mensajes clave.",
+            "narratedDialogue": "Un narrador relata un diálogo ocurrido entre personajes, mezclando narración y citas directas para trabajar atención y memoria secuencial."
+          }
+        },
+        "difficultyLevel": "Nivel de dificultad",
+        "difficulty": {
+          "easy": "Fácil",
+          "intermediate": "Intermedio",
+          "hard": "Difícil"
+        }
+      },
+      "audioEffects": {
+        "title": "Efectos de audio (Opcional)",
+        "reverb": "Reverb (0.0 - 1.0)",
+        "echo": "Eco (0.0 - 1.0)",
+        "backgroundNoise": "Ruido de fondo (0.0 - 1.0)",
+        "speedVariation": "Variación de velocidad (0.0 - 1.0)"
+      }
+    },
+    "settingsModal": {
+      "title": "Configuración de sesión - {{name}}",
+      "subtitle": "Gestiona la configuración de la sesión",
+      "configurationTab": "Configuración"
+    }
+  },
+  "toasts": {
+    "sessions": {
+      "fetchError": "Error al cargar las sesiones de juego",
+      "fetchByIdError": "Error al cargar la sesión de juego",
+      "createSuccess": "¡Sesión de juego creada exitosamente!",
+      "createError": "Error al crear la sesión de juego",
+      "updateSuccess": "¡Sesión de juego actualizada exitosamente!",
+      "updateError": "Error al actualizar la sesión de juego",
+      "updateConfigSuccess": "¡Configuración de sesión de juego actualizada exitosamente!",
+      "updateConfigError": "Error al actualizar la sesión de juego",
+      "deleteSuccess": "Sesión de juego eliminada exitosamente.",
+      "deleteError": "Error al eliminar la sesión de juego",
+      "startSuccess": "¡Sesión de juego iniciada exitosamente!",
+      "startError": "Error al iniciar la sesión de juego"
+    },
+    "play": {
+      "fetchRoundError": "Error al cargar la ronda actual",
+      "replayLimitReached": "Se alcanzó el límite de repeticiones",
+      "replayError": "No se pudo actualizar la repetición. Inténtalo de nuevo.",
+      "noCurrentRound": "No hay ronda actual disponible",
+      "submitError": "Error al enviar el intento",
+      "advanceError": "Error al avanzar a la siguiente ronda",
+      "finishSuccess": "¡Sesión finalizada exitosamente!",
+      "finishError": "Error al finalizar la sesión",
+      "fetchResultError": "Error al cargar el resultado de la sesión"
+    }
+  }
+}
+

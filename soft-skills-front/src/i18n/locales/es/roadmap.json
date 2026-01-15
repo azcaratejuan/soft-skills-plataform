@@ -1,0 +1,221 @@
+{
+  "title": "Planes de aprendizaje",
+  "placeholder": "Texto de placeholder para roadmap",
+  "myRoadmaps": {
+    "title": "Tus planes de aprendizaje",
+    "subtitle": "Visualiza y gestiona tus rutas de aprendizaje personalizadas",
+    "createNew": "Crear nuevo plan de aprendizaje",
+    "empty": {
+      "title": "Aún no hay planes de aprendizaje",
+      "description": "Comienza tu viaje de aprendizaje creando tu primer plan de aprendizaje personalizado. Construye rutas estructuradas para alcanzar tus objetivos.",
+      "button": "Crea tu primer plan de aprendizaje"
+    },
+    "card": {
+      "viewRoadmap": "Ver plan de aprendizaje",
+      "created": "Creado:",
+      "createdPublic": "Creado",
+      "step": "paso",
+      "steps": "pasos",
+      "noDescription": "No hay descripción disponible",
+      "notDefined": "No definido"
+    }
+  },
+  "createModal": {
+    "title": "Nuevo plan de aprendizaje",
+    "question": "¿Cómo te gustaría crear tu plan de aprendizaje?",
+    "options": {
+      "chatbot": {
+        "title": "Guiado por Aithena",
+        "description": "Deja que nuestro tutor de IA te guíe a través de una conversación personalizada para crear tu plan de aprendizaje."
+      },
+      "manual": {
+        "title": "Empezar desde cero",
+        "description": "Construye tu plan de aprendizaje manualmente usando nuestro editor visual."
+      }
+    },
+    "buttons": {
+      "cancel": "Cancelar",
+      "getStarted": "Comenzar"
+    }
+  },
+  "detail": {
+    "backToRoadmaps": "Volver a planes de aprendizaje",
+    "backToExplore": "Volver a explorar",
+    "editRoadmap": "Editar",
+    "copyRoadmap": "Copiar",
+    "copyRoadmapTooltip": "Crea una copia del roadmap en tu cuenta",
+    "createActionablePlan": "Crear plan accionable",
+    "createActionablePlanTooltip": "Convierte esta ruta de aprendizaje en un plan estructurado con objetivos y tareas manejables",
+    "createdBy": "Creado por",
+    "unknownAuthor": "Autor desconocido",
+    "learningSteps": "pasos de aprendizaje",
+    "created": "Creado:",
+    "notDefined": "No definido"
+  },
+  "editor": {
+    "sidebar": {
+      "title": "Componentes",
+      "dragDrop": "Arrastra y suelta en el lienzo",
+      "objective": "Objetivo",
+      "task": "Tarea"
+    },
+    "node": {
+      "tasks": "Tareas:",
+      "newObjective": "Nuevo objetivo",
+      "newTask": "Nueva tarea",
+      "untitled": "Plan de aprendizaje sin título",
+      "unassigned": "Sin asignar"
+    },
+    "sidebarEditor": {
+      "properties": "Propiedades",
+      "contentLinks": "Contenido y Enlaces"
+    },
+    "propertiesTab": {
+      "label": "Etiqueta",
+      "labelPlaceholder": "Ingresar etiqueta",
+      "x": "X",
+      "y": "Y",
+      "w": "W",
+      "h": "H",
+      "auto": "Auto",
+      "fontSize": "Tamaño de fuente",
+      "nodeColor": "Color del nodo"
+    },
+    "contentLinksTab": {
+      "title": "Título",
+      "titlePlaceholder": "Ingresar título",
+      "description": "Descripción",
+      "descriptionPlaceholder": "Ingresar descripción",
+      "resourceTitle": "Título del recurso",
+      "resourceUrl": "URL del recurso",
+      "remove": "Eliminar",
+      "addLink": "Agregar enlace",
+      "resourceTypes": {
+        "article": "Artículo",
+        "book": "Libro",
+        "video": "Video",
+        "web": "Web",
+        "other": "Otro"
+      }
+    },
+    "topbar": {
+      "untitled": "Plan de aprendizaje sin título",
+      "saveRoadmap": "Guardar",
+      "noDescription": "Aún no se ha agregado una descripción.",
+      "visibility": {
+        "onlyMe": "Solo visible para mí",
+        "anyoneCanView": "Cualquiera puede ver",
+        "unlisted": "Acceso no listado"
+      },
+      "menu": {
+        "duplicate": "Duplicar",
+        "delete": "Eliminar"
+      },
+      "tooltips": {
+        "back": "Volver",
+        "edit": "Editar plan de aprendizaje",
+        "menu": "Más opciones",
+        "sharing": "Opciones de acceso",
+        "save": "Guardar plan de aprendizaje",
+        "deleteNode": "Eliminar nodo"
+      },
+      "deleteModal": {
+        "title": "¿Eliminar roadmap?",
+        "message": "¿Estás seguro de que deseas eliminar \"{{title}}\"? Esta acción no se puede deshacer."
+      }
+    },
+    "form": {
+      "newRoadmap": "Nuevo plan de aprendizaje",
+      "editRoadmap": "Editar plan de aprendizaje",
+      "createRoadmap": "Crear plan de aprendizaje",
+      "saveChanges": "Guardar cambios",
+      "instruction": "Agrega un título y descripción a tu plan de aprendizaje.",
+      "titleLabel": "Título del plan de aprendizaje",
+      "titlePlaceholder": "Ingresar título",
+      "descriptionLabel": "Descripción",
+      "descriptionPlaceholder": "Ingresar descripción",
+      "validation": {
+        "titleRequired": "El título es obligatorio",
+        "descriptionRequired": "La descripción es obligatoria",
+        "maxCharacters": "Máximo 450 caracteres permitidos"
+      }
+    },
+    "sharing": {
+      "title": "Opciones de acceso",
+      "instruction": "Elige y modifica quién puede acceder a este plan de aprendizaje.",
+      "onlyMe": "Solo yo",
+      "public": "Público",
+      "onlyYouAccess": "Solo tú podrás acceder.",
+      "anyoneWithLink": "Cualquiera con el enlace puede acceder.",
+      "close": "Cerrar",
+      "update": "Guardar cambios"
+    }
+  },
+  "explore": {
+    "title": "Explorar planes de aprendizaje públicos",
+    "subtitle": "Descubre rutas de aprendizaje creadas por la comunidad",
+    "searchPlaceholder": "Buscar planes de aprendizaje públicos...",
+    "filterButton": "Filtrar planes de aprendizaje",
+    "applyFilters": "Aplicar filtros",
+    "clearFilters": "Limpiar filtros",
+    "activeFilters": "Filtros activos:",
+    "clearAllFilters": "Limpiar todos los filtros",
+    "filters": {
+      "author": "Autor",
+      "authorPlaceholder": "Ingresar nombre del autor",
+      "stepsRange": "Rango de pasos",
+      "minSteps": "pasos mín",
+      "maxSteps": "pasos máx"
+    },
+    "empty": {
+      "title": "No se encontraron planes de aprendizaje públicos",
+      "description": "Intenta ajustar tus términos de búsqueda o filtros para encontrar más planes de aprendizaje."
+    },
+    "showingResults": "Mostrando {{count}} de {{total}} planes de aprendizaje",
+    "errors": {
+      "loadFailed": "Error al cargar los planes de aprendizaje. Por favor, inténtalo de nuevo.",
+      "retry": "Reintentar",
+      "rangeError": "El valor máximo no puede ser menor que el valor mínimo"
+    },
+    "range": {
+      "to": "a"
+    }
+  },
+  "taskInformation": {
+    "visitResources": "Visita los siguientes recursos para aprender más:",
+    "noResources": "No hay recursos disponibles"
+  },
+  "chatbot": {
+    "assistant": "Tu asistente de planes de aprendizaje",
+    "endChat": "Finalizar chat",
+    "typing": "Escribiendo…",
+    "inputPlaceholder": "Escribe tu mensaje...",
+    "initialMessage": "¡Puedo ayudarte a crear un plan de aprendizaje para diversos temas como lenguajes de programación, desarrollo web, ciencia de datos y más. ¡Envíame un mensaje para comenzar!",
+    "conversationEnded": {
+      "message": "La conversación finalizó. Empieza una nueva conversación para continuar.",
+      "newConversation": "Nueva conversación"
+    }
+  },
+  "toasts": {
+    "fetchError": "Error al cargar tus planes de aprendizaje",
+    "fetchByIdError": "Error al cargar el plan de aprendizaje",
+    "deleteSuccess": "Plan de aprendizaje eliminado exitosamente.",
+    "deleteError": "Error al eliminar el plan de aprendizaje",
+    "createSuccess": "¡Plan de aprendizaje creado exitosamente!",
+    "createError": "Error al crear el plan de aprendizaje",
+    "updateSuccess": "¡Plan de aprendizaje actualizado exitosamente!",
+    "updateError": "Error al actualizar el plan de aprendizaje",
+    "updateMetadataSuccess": "¡Metadatos del plan de aprendizaje actualizados exitosamente!",
+    "updateMetadataError": "Error al actualizar los metadatos del plan de aprendizaje",
+    "copySuccess": "Plan de aprendizaje copiado exitosamente",
+    "copyError": "Error al copiar el plan de aprendizaje",
+    "convertToLearningGoalSuccess": "Plan de aprendizaje convertido en meta de aprendizaje correctamente",
+    "convertToLearningGoalError": "Error al convertir el plan de aprendizaje en meta de aprendizaje",
+    "validation": {
+      "noObjectives": "Un plan de aprendizaje público debe contener al menos un objetivo.",
+      "unassignedTasksVisibility": "Todas las tareas de un plan de aprendizaje público deben estar conectadas a un objetivo antes de hacerlo público.",
+      "unassignedTasksSave": "Todas las tareas de un plan de aprendizaje público deben estar conectadas a un objetivo antes de guardar."
+    }
+  }
+}
+
